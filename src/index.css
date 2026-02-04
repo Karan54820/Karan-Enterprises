@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Karan Enterprises B2B Design System
+   Primary: Navy/Dark Blue - Professional, trustworthy
+   Success: Green - Verified status
+   Warning: Amber - Unverified status
+   All colors in HSL format
+*/
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 0 0% 98%;
+    --foreground: 213 37% 20%;
+
+    /* Cards and elevated surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 213 37% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 37% 20%;
+
+    /* Primary: Navy Blue (#1e3a5f) */
+    --primary: 213 52% 24%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary: Soft gray-blue */
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 213 37% 20%;
+
+    /* Muted: Light gray */
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Accent: Lighter navy */
+    --accent: 213 45% 32%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Destructive: Red */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Success: Green (#22c55e) */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: Amber (#f59e0b) */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 10%;
+
+    /* Borders and inputs */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 213 52% 24%;
+
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 213 52% 24%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 213 52% 24%;
+    --sidebar-accent: 213 45% 32%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 213 45% 32%;
+    --sidebar-ring: 213 52% 40%;
+  }
+
+  .dark {
+    --background: 213 37% 12%;
+    --foreground: 0 0% 98%;
+
+    --card: 213 37% 15%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 213 37% 15%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 213 52% 50%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 213 30% 22%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 213 30% 22%;
+    --muted-foreground: 215 16% 65%;
+
+    --accent: 213 45% 40%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 213 30% 22%;
+    --input: 213 30% 22%;
+    --ring: 213 52% 50%;
+
+    --sidebar-background: 213 37% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 213 52% 50%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 213 37% 18%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 213 30% 22%;
+    --sidebar-ring: 213 52% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
